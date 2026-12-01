@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Diokhé Express – Transport urbain & livraison rapide à Mbour</title>
+<style>
+:root{--navy:#10306b;--orange:#ff8a00;--yellow:#ffc928;--bg:#fff8ee;--card:#fff;--text:#1b2540;--muted:#5b6580;--h2:#10306b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1630;--card:#18244a;--text:#f2f4fb;--muted:#a9b3d1;--h2:#ffc928}}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+.wrap{max-width:960px;margin:auto;padding:0 18px}
+header{background:var(--navy);color:#fff;position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:56px;gap:10px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:900;font-style:italic;letter-spacing:.5px}.brand b{color:var(--yellow)}
+.lg{width:38px;height:38px;border-radius:50%;background:#fff}
+nav{display:flex;gap:12px;flex-wrap:wrap}nav a{color:#fff;text-decoration:none;font-size:.88rem}
+.hero{background:linear-gradient(135deg,var(--navy) 0 45%,var(--orange) 45% 100%);color:#fff;padding:40px 0 50px}
+.hero .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.hero .big{width:130px;height:130px;border-radius:50%;background:#fff;border:4px solid var(--yellow)}
+.hero h1{font-size:clamp(2rem,8vw,3.3rem);margin:0;font-style:italic;font-weight:900;line-height:1.05}
+.hero h1 span{color:var(--yellow)}.hero p{max-width:460px;margin:12px 0 18px}
+.btn{display:inline-block;background:var(--yellow);color:var(--navy);font-weight:800;padding:12px 20px;border-radius:999px;text-decoration:none;border:0;font-size:1rem;cursor:pointer;margin:0 8px 8px 0}
+.btn.alt{background:#fff;border:1.5px solid var(--navy)}.btn.wa{background:#25d366;color:#fff}.btn.sm{padding:7px 12px;font-size:.85rem;margin:2px 4px 2px 0}
+section{padding:34px 0}.tint{background:rgba(255,138,0,.08)}
+h2{color:var(--h2);font-size:1.6rem;margin:0 0 6px}.sub{color:var(--muted);margin:0 0 18px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:var(--card);border-radius:16px;padding:18px;box-shadow:0 2px 10px rgba(16,48,107,.1)}
+.card h3{margin:6px 0;color:var(--orange)}.ico{font-size:1.8rem}
+table{width:100%;border-collapse:collapse}td,th{padding:10px 6px;border-bottom:1px solid rgba(120,130,160,.25);text-align:left}td:last-child,th:last-child{text-align:right;font-weight:800;color:var(--orange);white-space:nowrap}
+.scroll{overflow-x:auto}
+label{display:block;font-weight:600;margin:10px 0 4px;font-size:.9rem}
+input,select{width:100%;padding:12px;border-radius:10px;border:1.5px solid #c9d0e4;font-size:1rem;background:var(--card);color:var(--text)}
+.row{display:flex;gap:8px}.row input{flex:1}
+.tl{list-style:none;padding:0;margin:18px 0 0 8px;border-left:3px solid #d5dbec}
+.tl li{position:relative;padding:0 0 16px 20px;color:var(--muted)}
+.tl li::before{content:"";position:absolute;left:-10px;top:3px;width:16px;height:16px;border-radius:50%;background:#d5dbec;border:3px solid var(--card)}
+.tl li.done{color:var(--text)}.tl li.done::before{background:var(--orange)}
+.tl li.now::before{background:var(--yellow);box-shadow:0 0 0 5px rgba(255,201,40,.45)}
+.tl small{display:block;color:var(--muted)}
+.bar{height:10px;border-radius:9px;background:#d5dbec;overflow:hidden;margin-top:12px}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--orange),var(--yellow))}
+.msg{margin-top:12px;font-weight:600}.note{font-size:.82rem;color:var(--muted);margin-top:10px}
+.live{display:inline-block;background:#e53935;color:#fff;border-radius:6px;padding:1px 7px;font-size:.75rem;font-weight:800;margin-right:6px}
+.adm{border:2px dashed var(--orange);margin-top:18px}
+.ord{border-top:1px solid rgba(120,130,160,.25);padding:10px 0}
+footer{background:var(--navy);color:#fff;padding:28px 0 36px}footer a{color:var(--yellow)}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand"><img class="lg logoimg" alt="Logo">DIOKHÉ <b>EXPRESS</b></div>
+<nav><a href="#services">Services</a><a href="#tarifs">Tarifs</a><a href="#suivi">Suivi</a><a href="#commande">Commander</a><a href="#chauffeurs">Chauffeurs</a><a href="#contact">Contact</a></nav></div></header>
+
+<div class="hero"><div class="wrap"><img class="big logoimg" alt="Logo Diokhé Express"><div>
+<h1>DIOKHÉ <span>EXPRESS</span></h1>
+<p>Transport urbain et livraison rapide à Mbour – Madinatou Salam. « Thiak Thiak » &amp; « Zakarta » : rapide, sûr, suivi de bout en bout.</p>
+<a class="btn" href="#commande">Commander</a><a class="btn alt" href="#suivi">Suivre mon colis</a></div></div></div>
+
+<section id="services"><div class="wrap"><h2>Nos services</h2><p class="sub">Une flotte de motos identifiées, des chauffeurs équipés.</p>
+<div class="grid">
+<div class="card"><div class="ico">📦</div><h3>Livraison Thiak Thiak</h3>Colis, repas de fast-food, produits des commerces locaux et petites livraisons maraîchères, en caisse isotherme.</div>
+<div class="card"><div class="ico">🏍️</div><h3>Transport Zakarta</h3>Transport urbain express de personnes pour éviter les embouteillages de Mbour.</div>
+<div class="card"><div class="ico">🍽️</div><h3>Abonnements pro</h3>Formules mensuelles pour restaurants et commerces avec livraisons régulières.</div>
+<div class="card"><div class="ico">🦺</div><h3>Sécurité</h3>Chauffeurs identifiés (gilet logo), casques homologués, motos suivies par GPS.</div>
+</div></div></section>
+
+<section id="tarifs" class="tint"><div class="wrap"><h2>Tarifs des courses</h2><p class="sub">Tarifs indicatifs en FCFA, confirmés avant le départ.</p>
+<div class="card scroll"><table><thead><tr><th>Course</th><th>Prix</th></tr></thead><tbody id="tarifBody"></tbody></table>
+<p class="note">Abonnement mensuel pour restaurants et commerces : devis sur demande.</p></div></div></section>
+
+<section id="suivi"><div class="wrap"><h2>Suivi de colis &amp; de trajet</h2><p class="sub">Saisissez votre code (ex. <b>DX-DEMO</b> pour un exemple).</p>
+<div class="card"><div class="row"><input id="code" placeholder="DX-0000" autocapitalize="characters"><button class="btn" style="margin:0" onclick="suivre()">Suivre</button></div>
+<div id="res"></div><p class="note" id="liveNote"></p></div>
+<div id="admin"></div></div></section>
+
+<section id="commande" class="tint"><div class="wrap"><h2>Commander une livraison ou une course</h2><p class="sub">Votre demande nous parvient par WhatsApp ou e-mail ; nous vous confirmons le prix et vous donnons votre code de suivi.</p>
+<div class="card">
+<label>Nom</label><input id="nom"><label>Téléphone</label><input id="tel" type="tel" placeholder="+221 …">
+<label>Service</label><select id="svc"></select>
+<label>Lieu de départ</label><input id="dep" placeholder="Quartier, repère"><label>Destination</label><input id="arr" placeholder="Quartier, repère">
+<p><button class="btn" style="margin-top:14px" onclick="commander()">Envoyer ma demande</button></p><div id="out" class="msg"></div></div></div></section>
+
+<section id="chauffeurs"><div class="wrap"><h2>Devenez chauffeur Diokhé Express</h2><p class="sub">Roulez sur une moto de la flotte, avec la formule location-vente.</p>
+<div class="grid" style="margin-bottom:14px">
+<div class="card"><div class="ico">💰</div><h3>Redevance fixe</h3>3 500 à 4 000 FCFA par jour, 6 jours sur 7.</div>
+<div class="card"><div class="ico">🏍️</div><h3>La moto est à vous</h3>Propriété transférée après 12 à 15 mois de versements réguliers.</div>
+<div class="card"><div class="ico">🦺</div><h3>Équipé</h3>Casque homologué, gilet logo, caisse isotherme, suivi GPS et contrat clair.</div></div>
+<div class="card"><h3 style="margin-top:0">Postuler</h3>
+<label>Nom et prénom</label><input id="cn"><label>Téléphone</label><input id="ct" type="tel" placeholder="+221 …">
+<label>Quartier</label><input id="cq"><label>Permis de conduire moto</label><select id="cp"><option>Oui</option><option>Non</option><option>En cours</option></select>
+<label>Expérience (ex. livraison, taxi-moto)</label><input id="ce">
+<p><button class="btn" style="margin-top:14px" onclick="postuler()">Envoyer ma candidature</button></p><div id="cout" class="msg"></div></div></div></section>
+
+<footer id="contact"><div class="wrap">
+<div class="brand" style="margin-bottom:10px"><img class="lg logoimg" alt="Logo">DIOKHÉ <b>EXPRESS</b></div>
+📍 Madinatou Salam, Mbour (Sénégal)<br>📞 <a href="tel:+221779358552">+221 77 935 85 52</a><br>✉️ <a href="mailto:dramemoustaf@gmail.com">dramemoustaf@gmail.com</a><br><br>
+<a class="btn wa" href="https://wa.me/221779358552">WhatsApp</a>
+<p class="note" style="color:#c8d1ee">© Diokhé Holding SUARL – Diokhé Express</p></div></footer>
+
+<script>
+var LOGO="data:image/jpeg;base64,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";
+var TARIFS=[["Zakarta – course dans le quartier",500],["Zakarta – Mbour centre ↔ Madinatou Salam",1000],["Zakarta – autre quartier de Mbour",1500],["Livraison Thiak Thiak – petit colis ou repas",1000],["Livraison Thiak Thiak – colis moyen",1500],["Attente / aller-retour","+ 500"]];
+var SERVICES=["Livraison de colis (Thiak Thiak)","Transport de personne (Zakarta)","Livraison de repas"];
+var STEPS=["Demande reçue","Colis récupéré","En route","Livré"];
+var DEMO={step:2,svc:SERVICES[0],dep:"Madinatou Salam",arr:"Mbour centre",driver:"Moto n°2",lat:14.4206,lng:-16.9650,pos:Date.now(),log:["08:05","08:22","08:30",""]};
+var SUIVI_URL="";/* Collez ici le lien de votre application de suivi Glide, entre les guillemets */
+var db=null,isAdmin=false,unsub=null,watchId=null,$=function(i){return document.getElementById(i)};
+function el(t,txt,cls){var e=document.createElement(t);if(txt!==undefined)e.textContent=txt;if(cls)e.className=cls;return e}
+document.querySelectorAll(".logoimg").forEach(function(i){i.src=LOGO});
+TARIFS.forEach(function(r){var tr=el("tr");tr.appendChild(el("td",r[0]));tr.appendChild(el("td",typeof r[1]=="number"?r[1]+" F":r[1]+" F"));$("tarifBody").appendChild(tr)});
+SERVICES.forEach(function(s){$("svc").appendChild(el("option",s))});
+function hhmm(ts){return new Date(ts).toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"})}
+
+function render(d,live){
+ var r=$("res");r.textContent="";
+ r.appendChild(el("p",d.svc+" : "+d.dep+" → "+d.arr+(d.driver?" – "+d.driver:""),"msg"));
+ var bar=el("div","","bar"),i=el("i");i.style.width=Math.round((d.step+1)/STEPS.length*100)+"%";bar.appendChild(i);r.appendChild(bar);
+ var ul=el("ul","","tl");
+ STEPS.forEach(function(s,k){var li=el("li",s);li.className=k<d.step?"done":k==d.step?"done now":"";var t=(d.log||[])[k];if(t)li.appendChild(el("small",t));ul.appendChild(li)});
+ r.appendChild(ul);
+ if(d.lat&&d.step<3){var p=el("p","","msg");p.appendChild(el("span","EN DIRECT","live"));
+  var a=el("a","Voir la moto sur la carte (mis à jour à "+hhmm(d.pos)+")");a.href="https://www.openstreetmap.org/?mlat="+d.lat+"&mlon="+d.lng+"#map=16/"+d.lat+"/"+d.lng;a.target="_blank";a.rel="noopener";p.appendChild(a);r.appendChild(p)}
+ if(d.step==3)r.appendChild(el("p","✅ Colis livré. Merci de votre confiance !","msg"));
+}
+function suivre(){
+ var c=$("code").value.trim().toUpperCase(),r=$("res");if(unsub){unsub();unsub=null}
+ if(!c){r.textContent="Entrez un code de suivi.";return}
+ if(c==="DX-DEMO"){render(DEMO);$("liveNote").textContent="Exemple de démonstration.";return}
+ if(!db){r.textContent="";if(SUIVI_URL){var g=el("a","Ouvrir le suivi de mon colis","btn");g.href=SUIVI_URL;g.target="_blank";g.rel="noopener";r.appendChild(g)}else r.textContent="Le suivi en ligne arrive bientôt. Pour connaître l’état de votre colis, appelez le +221 77 935 85 52.";return}
+ r.textContent="Recherche…";
+ try{unsub=db.collection("colis").doc(c).onSnapshot(function(s){
+  if(!s.exists){r.textContent="Code introuvable. Vérifiez-le ou appelez le +221 77 935 85 52.";return}
+  render(s.data());$("liveNote").textContent="Mise à jour automatique en direct."},
+  function(){r.textContent="Suivi indisponible pour le moment. Appelez le +221 77 935 85 52."})}
+ catch(e){r.textContent="Suivi indisponible pour le moment."}
+}
+function msgTxt(t){return encodeURIComponent(t)}
+function envoi(out,code,t,sujet){
+ out.textContent="";
+ if(code)out.appendChild(el("p","Notez votre code de suivi : "+code));
+ var w=el("a","Envoyer par WhatsApp","btn wa");w.href="https://wa.me/221779358552?text="+msgTxt(t);
+ var m=el("a","Par e-mail","btn alt");m.href="mailto:dramemoustaf@gmail.com?subject="+msgTxt(sujet)+"&body="+msgTxt(t);
+ out.appendChild(w);out.appendChild(m);
+}
+function commander(){
+ var v=function(i){return $(i).value.trim()};
+ if(!v("nom")||!v("tel")||!v("dep")||!v("arr")){$("out").textContent="Merci de remplir tous les champs.";return}
+ var t="Demande Diokhé Express\nNom : "+v("nom")+"\nTél : "+v("tel")+"\nService : "+v("svc")+"\nDépart : "+v("dep")+"\nDestination : "+v("arr");
+ envoi($("out"),"",t,"Demande de course / livraison");
+ $("out").insertBefore(el("p","Envoyez votre demande ; le code de suivi vous sera communiqué à la prise en charge."),$("out").firstChild);
+}
+function postuler(){
+ var v=function(i){return $(i).value.trim()};
+ if(!v("cn")||!v("ct")||!v("cq")){$("cout").textContent="Merci de remplir nom, téléphone et quartier.";return}
+ var t="Candidature chauffeur Diokhé Express\nNom : "+v("cn")+"\nTél : "+v("ct")+"\nQuartier : "+v("cq")+"\nPermis moto : "+v("cp")+"\nExpérience : "+v("ce");
+ envoi($("cout"),"",t,"Candidature chauffeur");
+
+}
+
+/* Espace gestion (propriétaire / éditeurs) */
+function buildAdmin(){
+ var a=$("admin");a.className="card adm";a.appendChild(el("h3","Espace gestion Diokhé Express"));
+ a.appendChild(el("p","Enregistrez un colis, faites avancer son statut et partagez la position de la moto en direct.","note"));
+ var f=el("div");
+ [["ag","Client / repère interne (non publié)"],["ad","Départ"],["aa","Arrivée"],["ar","Chauffeur / moto"]].forEach(function(x){f.appendChild(el("label",x[1]));var i=el("input");i.id=x[0];f.appendChild(i)});
+ f.appendChild(el("label","Service"));var s=el("select");s.id="as";SERVICES.forEach(function(x){s.appendChild(el("option",x))});f.appendChild(s);
+ var b=el("button","Créer le colis","btn");b.style.marginTop="12px";b.onclick=creer;f.appendChild(b);f.appendChild(el("div","","msg")).id="amsg";
+ a.appendChild(f);var l=el("div");l.id="alist";a.appendChild(l);
+ db.collection("colis").onSnapshot(function(q){
+  l.textContent="";
+  q.docs.sort(function(x,y){return (y.data().created||0)-(x.data().created||0)}).slice(0,15).forEach(function(s){
+   var d=s.data(),o=el("div","","ord");o.appendChild(el("b",s.id+" – "+d.dep+" → "+d.arr+" ("+STEPS[d.step]+")"));o.appendChild(el("br"));
+   STEPS.forEach(function(n,k){var bt=el("button",n,"btn sm"+(k==d.step?"":" alt"));bt.onclick=function(){majStatut(s.id,d,k)};o.appendChild(bt)});
+   var g=el("button",watchId?"Arrêter la position":"Partager ma position","btn sm alt");g.onclick=function(){gps(s.id)};o.appendChild(g);
+   l.appendChild(o)})},function(){});
+}
+function creer(){
+ var v=function(i){return $(i).value.trim()};
+ if(!v("ad")||!v("aa")){$("amsg").textContent="Départ et arrivée requis.";return}
+ var code="DX-"+Math.floor(1000+Math.random()*9000);
+ db.collection("colis").doc(code).set({svc:v("as"),dep:v("ad"),arr:v("aa"),driver:v("ar"),step:0,created:Date.now(),log:[hhmm(Date.now()),"","",""]})
+  .then(function(){$("amsg").textContent="Colis créé. Code à donner au client : "+code})
+  .catch(function(){$("amsg").textContent="Échec de l’enregistrement."});
+}
+function majStatut(id,d,k){var log=(d.log||["","","",""]).slice();log[k]=hhmm(Date.now());db.collection("colis").doc(id).update({step:k,log:log})}
+function gps(id){
+ if(watchId){navigator.geolocation.clearWatch(watchId);watchId=null;return}
+ if(!navigator.geolocation){alert("Position indisponible sur cet appareil.");return}
+ watchId=navigator.geolocation.watchPosition(function(p){db.collection("colis").doc(id).update({lat:p.coords.latitude,lng:p.coords.longitude,pos:Date.now()})},
+  function(){watchId=null;alert("Position refusée ou indisponible. Ouvrez la page dans le navigateur de la moto et autorisez la localisation.")},{enableHighAccuracy:true,maximumAge:10000});
+}
+(async function(){
+ try{if(window.claude&&claude.use){db=await claude.use("db");var u=await claude.use("user");if(db&&u&&u.canEdit)isAdmin=await u.canEdit();if(db&&isAdmin)buildAdmin()}}catch(e){}
+})();
+</script>
+</body>
+</html>
